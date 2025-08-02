@@ -1,5 +1,9 @@
+<script setup lang="ts"></script>
+
 <template>
-  <div class="bg-red-500">
+  <NuxtLayout>
     <NuxtPage></NuxtPage>
-  </div>
+  </NuxtLayout>
 </template>
+
+<style lang="scss" scoped></style>
